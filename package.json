@@ -1,7 +1,7 @@
 {
   "name": "dvoa-results-poster",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Standalone tool for posting orienteering event results online - generates HTML results and splits pages from OE12 XML files",
   "author": "DVOA",
   "type": "module",
